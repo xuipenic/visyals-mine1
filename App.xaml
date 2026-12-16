@@ -1,0 +1,30 @@
+<Application x:Class="MineVisuals.App"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ StartupUri="MainWindow.xaml">
+ <Application.Resources>
+  <SolidColorBrush x:Key="Bg" Color="#0A100D"/>
+  <SolidColorBrush x:Key="Panel" Color="#121D17"/>
+  <SolidColorBrush x:Key="Panel2" Color="#19271F"/>
+  <SolidColorBrush x:Key="Green" Color="#48E58B"/>
+  <SolidColorBrush x:Key="Muted" Color="#9BB3A4"/>
+  <Style TargetType="Button">
+   <Setter Property="Background" Value="#24583A"/><Setter Property="Foreground" Value="White"/>
+   <Setter Property="BorderThickness" Value="0"/><Setter Property="Padding" Value="14,9"/>
+   <Setter Property="Margin" Value="4"/><Setter Property="FontWeight" Value="SemiBold"/>
+   <Setter Property="Cursor" Value="Hand"/>
+  </Style>
+  <Style TargetType="TextBox">
+   <Setter Property="Background" Value="#0D1711"/><Setter Property="Foreground" Value="White"/>
+   <Setter Property="BorderBrush" Value="#315640"/><Setter Property="Padding" Value="9"/>
+   <Setter Property="Margin" Value="4"/>
+  </Style>
+  <Style TargetType="ComboBox">
+   <Setter Property="Background" Value="#19271F"/><Setter Property="Foreground" Value="White"/>
+   <Setter Property="Padding" Value="7"/><Setter Property="Margin" Value="4"/>
+  </Style>
+  <Style TargetType="TabItem">
+   <Setter Property="Foreground" Value="#D8F5E2"/><Setter Property="Padding" Value="18,10"/>
+  </Style>
+ </Application.Resources>
+</Application>
